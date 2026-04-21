@@ -1,0 +1,101 @@
+{
+  "tts_engine": {
+    "provider": "minimax",
+    "timeout": 30,
+    "max_retries": 2,
+    "minimax": {
+      "url": "https://api.minimaxi.com/v1/t2a_v2?GroupId=2027708094057816351",
+      "key": "sk-api-6-5wgPcKfDToa6X5mU3Z3UYLhLMBErz_d9sncaDlE32c0gB0oJCRDOVgHQFedqy9mg9cFKJITFf1sBhSihWw28EpW-_i-7aw9vqWbr91VckK0ifmERt8m2A",
+      "model": "speech-2.8-hd",
+      "voice_id": "ttv-voice-2026030101422326-F7nw4xWJ",
+      "speed": 0.95,
+      "vol": 1.0,
+      "pitch": 0,
+      "emotion": "auto",
+      "audio_format": "mp3",
+      "sample_rate": 32000,
+      "bitrate": 128000,
+      "channel": 1
+    }
+  },
+  "feature_policies": {
+    "voice_output": {
+      "enable": false,
+      "mode": "blacklist",
+      "disabled_umos": []
+    },
+    "text_voice_output": {
+      "enable": true,
+      "mode": "blacklist",
+      "disabled_umos": []
+    },
+    "segmented_output": {
+      "enable": false,
+      "mode": "blacklist"
+    },
+    "probability_output": {
+      "enable": false,
+      "mode": "blacklist"
+    }
+  },
+  "probability": {
+    "prob": 1.0
+  },
+  "text_limit": 500,
+  "text_min_limit": 2,
+  "cooldown": 0,
+  "emotion_route": {
+    "enable": false,
+    "marker": {
+      "enable": false,
+      "tag": "EMO",
+      "prompt_hint": ""
+    },
+    "keywords": {
+      "happy": [
+        "开心",
+        "哈哈",
+        "嘻嘻",
+        "高兴",
+        "棒",
+        "喜欢",
+        "爱你",
+        "甜",
+        "幸福",
+        "快乐"
+      ],
+      "sad": [
+        "难过",
+        "伤心",
+        "哭",
+        "抱歉",
+        "对不起",
+        "可惜",
+        "遗憾",
+        "失落",
+        "委屈"
+      ],
+      "angry": [
+        "生气",
+        "烦",
+        "讨厌",
+        "气死",
+        "混蛋",
+        "滚",
+        "不爽"
+      ]
+    },
+    "voice_map": {
+      "neutral": "ttv-voice-2026030101422326-F7nw4xWJ",
+      "happy": "ttv-voice-2026030101422326-F7nw4xWJ",
+      "sad": "ttv-voice-2026030101422326-F7nw4xWJ",
+      "angry": "ttv-voice-2026030101422326-F7nw4xWJ"
+    },
+    "speed_map": {
+      "neutral": 0.95,
+      "happy": 1.0,
+      "sad": 0.9,
+      "angry": 1.0
+    }
+  }
+}

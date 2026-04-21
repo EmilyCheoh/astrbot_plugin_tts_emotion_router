@@ -4,12 +4,6 @@ test_*.py
 debug_*.py
 *debug*.py
 
-# 数据文件
-data/
-*.db
-*.sqlite
-*.json
-
 # 临时文件
 *.tmp
 *.temp
